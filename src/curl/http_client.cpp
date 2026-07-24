@@ -1,4 +1,5 @@
 #include "http_client.h"
+#include <iterator>
 
 #define ALOG(priority, tag, ...)                                               \
   ((void)__android_log_print(ANDROID_##priority, tag, __VA_ARGS__))
